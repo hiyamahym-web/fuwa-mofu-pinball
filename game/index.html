@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuwa Mofu Pinball — Dream Fluff Fever</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="wrap">
+  <section class="table-frame">
+    <canvas id="game" width="600" height="900" aria-label="Fuwa Mofu Pinball table: flippers, a ball, three star bumpers, two ramps, five drop targets, four rollover lanes and a drain"></canvas>
+  </section>
+  <aside class="panel">
+    <h1>FUWA MOFU PINBALL</h1>
+    <p class="tagline">Dream Fluff Fever — a Yume-Mofu Pastel Print table</p>
+
+    <div class="scoreboard">
+      <div class="score-main">
+        <span class="label">SCORE</span>
+        <span id="score" class="score-value">0</span>
+      </div>
+      <div class="score-row">
+        <span>BEST <b id="high">0</b></span>
+        <span>BALL <b id="ball">1 / 3</b></span>
+        <span>BONUS <b id="mult">x1</b></span>
+        <span>COMBO <b id="combo">—</b></span>
+      </div>
+      <div id="fever" class="fever-line"></div>
+      <div class="fluff-row">
+        <span class="label">FLUFF METER</span>
+        <span id="fluff" class="fluff-hearts">♡♡♡♡♡♡♡♡♡♡</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>THE CHAIN</h2>
+      <p>Star Bumpers pump Fuwa's <b>Fluff Meter</b>; a full meter bursts into
+      <b>MOFU FEVER</b> — everything scores <b>x5</b> and the Dream Ramp's cloud
+      gate blows open; clear it during Fever for the <b>50,000 Fluff Jackpot</b>.</p>
+    </div>
+
+    <div class="card">
+      <h2>HOW TO PLAY — follow the numbers on the table</h2>
+      <ol class="howto">
+        <li><b>Star Bumpers</b> — every hit is +100 and pumps the Fluff Meter.</li>
+        <li><b>Rainbow Ramp</b> — 10,000 x your combo. Chain shots inside 4s to raise it, up to x8.</li>
+        <li><b>Dream Ramp</b> — its cloud gate opens only in FEVER. The Jackpot is 50,000.</li>
+        <li><b>MOFU Lanes</b> — light all 4 rollovers for +1 bonus multiplier, up to x5.</li>
+        <li><b>FUWA Targets</b> — drop all 5 for 5,000, +3 fluff, and the Kickback re-arms.</li>
+        <li><b>Fluff Meter</b> — 10 hits bursts into MOFU FEVER: 20 seconds at x5.</li>
+      </ol>
+      <p class="fine">Plus a Cloud Spinner (25 a tick), two kick slingshots, an 8-second
+      Ball Save on every launch, and a Kickback hiding in the left outlane.</p>
+    </div>
+
+    <div class="card">
+      <h2>ON THE TABLE</h2>
+      <p class="contents">3 star bumpers · 2 ramps · 5 drop targets · 4 rollover lanes ·
+      1 spinner · 2 slingshots · combos to x8 · fever x5 · 3 balls</p>
+      <h2>CONTROLS</h2>
+      <p class="fine">Flippers: <b>Z / ←</b> and <b>/ / →</b>, or click a side of the table.
+      Plunger: hold <b>↓ / Space</b> (or hold the lane) and release.
+      <b>Enter</b> starts · <b>G</b> guide · <b>M</b> mute.</p>
+    </div>
+  </aside>
+</main>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
